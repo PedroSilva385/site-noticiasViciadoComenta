@@ -8,6 +8,7 @@ autor: Pedro Silva
 resumo: >-
   ANACOM decide renovar DUER a MEO, NOS e Vodafone pelo período de 12 meses...
   Impasse sobre taxa de renovação trava processo!
+video: 'https://www.youtube.com/watch?v=pqljpuCxOKw'
 ---
 A [ANACOM apresentou uma nova proposta](https://www.anacom.pt/streaming/SPD_de_alteracaocondicaoprazodosDUER.pdf?contentId=1864614&field=ATTACHED_FILE) relativamente ao futuro dos Direitos de Utilização do Espectro de Radiofrequências (DUER) atualmente detidos pela MEO, NOS e Vodafone, cujos prazos de validade começam a terminar em 2027. Este processo é particularmente relevante para o mercado das telecomunicações em Portugal, uma vez que está em causa a continuidade da utilização de frequências essenciais para a prestação de serviços de comunicações móveis.
 
