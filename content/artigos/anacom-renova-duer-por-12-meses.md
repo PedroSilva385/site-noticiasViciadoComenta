@@ -27,7 +27,7 @@ Importa sublinhar que esta extensão não representa uma renovação definitiva 
 
 Outro ponto relevante diz respeito aos restantes direitos de utilização que a ANACOM pretendia renovar por iniciativa própria, nomeadamente nas faixas dos 900 MHz, 1800 MHz e 2100 MHz. Neste caso, o regulador propõe colocar termo aos respetivos procedimentos de renovação, uma vez que estes direitos ainda não se encontram próximos do fim da sua validade. A avaliação poderá ser retomada posteriormente, quando estiver definido o regime legal aplicável à taxa de renovação.
 
-![2](/assets/imagens/anacomspd2)
+![2](/assets/imagens/anacomspd2.png)
 
 Relativamente aos prazos necessários para ultrapassar este impasse, a ANACOM estima que poderá ser necessário aproximadamente um ano. O regulador aponta para um período de até seis meses para a aprovação e publicação do enquadramento legislativo relativo à taxa de renovação, seguindo-se um período adicional de até seis meses para desenvolver um novo procedimento e tomar uma decisão sobre a renovação dos direitos.
 
