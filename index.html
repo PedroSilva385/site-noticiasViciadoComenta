@@ -80,7 +80,7 @@
      crossorigin="anonymous"></script>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="assets/home.css?v=20261021-2">
+<link rel="stylesheet" href="assets/home.css?v=20261226-partner">
   <link rel="stylesheet" href="assets/consent-banner.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XJ3P1K6694"></script>
@@ -367,8 +367,26 @@
   </div>
 
   <aside class="sidebar-right">
+    <!-- ================================================================
+         ZONA DE PARCEIRO — Instant Gaming (apenas na homepage)
+         Link de parceiro ativo: https://www.instant-gaming.com/?igr=Viciado
+         Logo: guardar em assets/imagens/parceiros/instant-gaming.png
+         (enquanto o ficheiro não existir aparece o texto "Instant Gaming").
+         ================================================================ -->
+    <section class="partner-card" aria-label="Parceiro: Instant Gaming">
+      <a class="partner-card__link" href="https://www.instant-gaming.com/?igr=Viciado" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="partner-card__kicker">Parceiro</span>
+        <span class="partner-card__logo-wrap">
+          <img class="partner-card__logo" src="assets/imagens/parceiros/instant-gaming.png" alt="Instant Gaming" width="220" height="52" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+          <span class="partner-card__fallback" hidden><strong>Instant</strong>Gaming</span>
+        </span>
+        <span class="partner-card__cta">Ver ofertas <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+    </section>
+
     <h3 class="sidebar-title">Artigos Mais Lidos</h3>
     <div class="artigos-mais-lidos-widget" id="artigosMaisLidos"></div>
+  </aside>
 </main>
 
 <section class="editorial-section" aria-labelledby="editorialTitle" style="max-width:1200px;margin:0 auto 32px;padding-left:20px;padding-right:20px;">
