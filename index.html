@@ -124,7 +124,7 @@
         <i class="fab fa-youtube"></i>
       </div>
       <div class="stat-info">
-        <div class="stat-number" id="youtube-count">6700</div>
+        <div class="stat-number" id="youtube-count">7100+</div>
         <div class="stat-label">Subscribers</div>
       </div>
     </div>
@@ -570,8 +570,8 @@ initMojibakeRepairObserver();
 // NOTA: Para atualizar manualmente, altere os valores abaixo:
 const SOCIAL_STATS = {
   youtube: {
-    count: 6700,
-    lastUpdated: '2026-09-30' // Data da última atualização manual
+    count: 7100,
+    lastUpdated: '2026-12-26' // Data da última atualização manual
   },
   twitch: {
     count: 4500,
@@ -617,7 +617,7 @@ function checkAndUpdateStats() {
   const youtubeEl = document.getElementById('youtube-count');
   const twitchEl = document.getElementById('twitch-count');
   
-  if (youtubeEl) youtubeEl.textContent = formatNumber(youtubeCount);
+  if (youtubeEl) youtubeEl.textContent = formatNumber(youtubeCount) + '+';
   if (twitchEl) twitchEl.textContent = formatNumber(twitchCount);
 }
 

@@ -2920,7 +2920,7 @@ footer {
         <h4 class="sidebar-card-title">Siga-nos</h4>
         <div class="sidebar-social-stats">
           <div class="sidebar-social-stat">
-            <div class="stat-count" id="sidebarYoutubeCount">6.700</div>
+            <div class="stat-count" id="sidebarYoutubeCount">7.100+</div>
             <div class="stat-label"><i class="fab fa-youtube"></i> subscritores</div>
           </div>
           <div class="sidebar-social-stat">
@@ -5037,10 +5037,10 @@ function renderSidebarSocial() {
 
   const youtubeEl = document.getElementById('sidebarYoutubeCount');
   const twitchEl = document.getElementById('sidebarTwitchCount');
-  const youtubeCount = parseInt(localStorage.getItem('youtube_count'), 10) || 6700;
+  const youtubeCount = Math.max(parseInt(localStorage.getItem('youtube_count'), 10) || 0, 7100);
   const twitchCount = parseInt(localStorage.getItem('twitch_count'), 10) || 4500;
 
-  if (youtubeEl) youtubeEl.textContent = youtubeCount.toLocaleString('pt-PT');
+  if (youtubeEl) youtubeEl.textContent = youtubeCount.toLocaleString('pt-PT') + '+';
   if (twitchEl) twitchEl.textContent = twitchCount.toLocaleString('pt-PT');
   card.hidden = false;
 }
